@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "ホスト",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "ポート",
+  "panel.connect": "接続",
+  "panel.connecting": "接続中…",
+  "panel.errorEmptyHost": "ホストを入力してください",
+  "panel.errorConnect": "接続に失敗しました",
+  "panel.connected": "{host}:{port} に接続しました",
+  "panel.recent": "最近の接続",
+  "panel.clearRecent": "クリア",
+  "panel.noRecent": "最近の接続はありません",
+  "panel.quickTargets": "クイックアクセス",
+  "panel.statusActive": "オンライン",
+  "panel.statusDisconnected": "切断済み",
+  "panel.loginDetected": "{host} でログインプロンプトを検出",
+  "panel.loginBody": "セッションが認証情報を要求しています。タブをクリックして応答してください。",
+  "setting.quickTargets": "クイック接続ターゲット",
+  "setting.quickTargetsDesc": "クイックアクセスボタンとして表示する [{ label, host, port }] の JSON 配列。",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "telnet://{host}:{port} を開いています"
+}

@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "Host",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "Porta",
+  "panel.connect": "Conectar",
+  "panel.connecting": "Conectando…",
+  "panel.errorEmptyHost": "O host não pode estar vazio",
+  "panel.errorConnect": "Falha na conexão",
+  "panel.connected": "Conectado a {host}:{port}",
+  "panel.recent": "Recentes",
+  "panel.clearRecent": "Limpar",
+  "panel.noRecent": "Nenhuma conexão recente",
+  "panel.quickTargets": "Acesso rápido",
+  "panel.statusActive": "Online",
+  "panel.statusDisconnected": "Desconectado",
+  "panel.loginDetected": "Solicitação de login detectada em {host}",
+  "panel.loginBody": "A sessão está solicitando credenciais. Clique na aba para responder.",
+  "setting.quickTargets": "Alvos de acesso rápido",
+  "setting.quickTargetsDesc": "Array JSON [{ label, host, port }] exibido como botões de acesso rápido.",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "Abrindo telnet://{host}:{port}"
+}

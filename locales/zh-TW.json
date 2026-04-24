@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "主機",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "連接埠",
+  "panel.connect": "連線",
+  "panel.connecting": "連線中…",
+  "panel.errorEmptyHost": "主機位址不能為空",
+  "panel.errorConnect": "連線失敗",
+  "panel.connected": "已連線到 {host}:{port}",
+  "panel.recent": "最近連線",
+  "panel.clearRecent": "清除",
+  "panel.noRecent": "無最近連線",
+  "panel.quickTargets": "快速存取",
+  "panel.statusActive": "線上",
+  "panel.statusDisconnected": "已中斷",
+  "panel.loginDetected": "偵測到 {host} 的登入提示",
+  "panel.loginBody": "工作階段正在要求憑證，請點選頁籤回應。",
+  "setting.quickTargets": "快速連線目標",
+  "setting.quickTargetsDesc": "JSON 陣列 [{ label, host, port }]，顯示為快速存取按鈕。",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "正在開啟 telnet://{host}:{port}"
+}

@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "Máy chủ",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "Cổng",
+  "panel.connect": "Kết nối",
+  "panel.connecting": "Đang kết nối…",
+  "panel.errorEmptyHost": "Máy chủ không được để trống",
+  "panel.errorConnect": "Kết nối thất bại",
+  "panel.connected": "Đã kết nối đến {host}:{port}",
+  "panel.recent": "Gần đây",
+  "panel.clearRecent": "Xóa",
+  "panel.noRecent": "Không có kết nối gần đây",
+  "panel.quickTargets": "Truy cập nhanh",
+  "panel.statusActive": "Trực tuyến",
+  "panel.statusDisconnected": "Đã ngắt kết nối",
+  "panel.loginDetected": "Phát hiện lời nhắc đăng nhập trên {host}",
+  "panel.loginBody": "Phiên đang yêu cầu thông tin xác thực. Nhấp vào tab để trả lời.",
+  "setting.quickTargets": "Mục tiêu truy cập nhanh",
+  "setting.quickTargetsDesc": "Mảng JSON [{ label, host, port }] hiển thị dưới dạng nút truy cập nhanh.",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "Đang mở telnet://{host}:{port}"
+}

@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "Host",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "Port",
+  "panel.connect": "Verbinden",
+  "panel.connecting": "Verbinde…",
+  "panel.errorEmptyHost": "Host darf nicht leer sein",
+  "panel.errorConnect": "Verbindung fehlgeschlagen",
+  "panel.connected": "Verbunden mit {host}:{port}",
+  "panel.recent": "Kürzlich",
+  "panel.clearRecent": "Löschen",
+  "panel.noRecent": "Keine kürzlichen Verbindungen",
+  "panel.quickTargets": "Schnellzugriff",
+  "panel.statusActive": "Online",
+  "panel.statusDisconnected": "Getrennt",
+  "panel.loginDetected": "Anmeldeaufforderung auf {host} erkannt",
+  "panel.loginBody": "Die Sitzung fordert Anmeldedaten an. Klicken Sie auf den Tab, um zu antworten.",
+  "setting.quickTargets": "Schnellzugriffsziele",
+  "setting.quickTargetsDesc": "JSON-Array [{ label, host, port }], das als Schnellzugriffsschaltflächen angezeigt wird.",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "Öffne telnet://{host}:{port}"
+}

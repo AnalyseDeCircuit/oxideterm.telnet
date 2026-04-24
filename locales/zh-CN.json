@@ -1,0 +1,23 @@
+{
+  "tab.title": "Telnet",
+  "panel.host": "主机",
+  "panel.hostPlaceholder": "192.168.1.1",
+  "panel.port": "端口",
+  "panel.connect": "连接",
+  "panel.connecting": "连接中…",
+  "panel.errorEmptyHost": "主机地址不能为空",
+  "panel.errorConnect": "连接失败",
+  "panel.connected": "已连接到 {host}:{port}",
+  "panel.recent": "最近连接",
+  "panel.clearRecent": "清除",
+  "panel.noRecent": "无最近连接",
+  "panel.quickTargets": "快速访问",
+  "panel.statusActive": "在线",
+  "panel.statusDisconnected": "已断开",
+  "panel.loginDetected": "检测到 {host} 的登录提示",
+  "panel.loginBody": "会话正在请求凭据，请点击标签页响应。",
+  "setting.quickTargets": "快速连接目标",
+  "setting.quickTargetsDesc": "JSON 数组 [{ label, host, port }]，显示为快速访问按钮。",
+  "toast.connectTitle": "Telnet",
+  "toast.connectDesc": "正在打开 telnet://{host}:{port}"
+}

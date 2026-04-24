@@ -1,0 +1,46 @@
+{
+  "id": "com.oxideterm.telnet",
+  "name": "Telnet Client",
+  "version": "0.1.0",
+  "description": "Minimal Telnet client for quick access to routers, switches, and legacy devices. Uses OxideTerm's native Telnet transport — no external process needed.",
+  "author": "OxideTerm",
+  "main": "./main.js",
+  "engines": {
+    "oxideterm": ">=1.3.2"
+  },
+  "locales": "./locales",
+  "contributes": {
+    "sidebarPanels": [
+      {
+        "id": "telnet-sidebar",
+        "title": "tab.title",
+        "icon": "Cable",
+        "position": "top"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "telnet-connect",
+        "title": "tab.title",
+        "icon": "Cable"
+      }
+    ],
+    "terminalTransports": ["telnet"],
+    "terminalHooks": {
+      "shortcuts": [],
+      "outputProcessor": true
+    },
+    "settings": [
+      {
+        "id": "quickTargets",
+        "type": "string",
+        "default": "[{\"label\":\"Router\",\"host\":\"192.168.1.1\",\"port\":23},{\"label\":\"Switch\",\"host\":\"192.168.1.2\",\"port\":23}]",
+        "title": "Quick-connect targets",
+        "description": "JSON array of { label, host, port } objects shown as quick-access buttons."
+      }
+    ],
+    "apiCommands": [
+      "create_local_terminal"
+    ]
+  }
+}
