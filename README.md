@@ -2,6 +2,9 @@
 
 A minimal Telnet client plugin for [OxideTerm](https://github.com/AnalyseDeCircuit/OxideTerm), providing quick access to routers, switches, and legacy devices via native Telnet protocol — no external `telnet` binary needed.
 
+> [!WARNING]
+> OxideTerm **v1.3.2 and later** includes native Telnet support as a built-in feature. You do **not** need to install this plugin on OxideTerm v1.3.2+. This repository is kept for historical reference and plugin examples.
+
 ## Features
 
 - **Native Telnet transport** — OxideTerm's built-in Telnet stack (RFC 854), zero external dependencies
@@ -13,7 +16,7 @@ A minimal Telnet client plugin for [OxideTerm](https://github.com/AnalyseDeCircu
 
 ## Requirements
 
-- OxideTerm >= 1.3.2
+- OxideTerm **v1.3.2** or later if you are studying or testing this plugin. For normal Telnet usage, OxideTerm v1.3.2+ already has built-in Telnet support and does not require this plugin.
 
 ## Installation
 

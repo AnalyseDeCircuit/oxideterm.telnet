@@ -2,6 +2,9 @@
 
 一个最简 Telnet 客户端插件，为 [OxideTerm](https://github.com/AnalyseDeCircuit/OxideTerm) 提供快速访问路由器、交换机和老旧设备的原生 Telnet 能力——无需外部 `telnet` 程序。
 
+> [!WARNING]
+> OxideTerm **v1.3.2 及以上版本**已经内置原生 Telnet 支持，无需再安装本插件。本仓库主要保留作为历史参考和插件示例。
+
 ## 功能
 
 - **原生 Telnet 传输** — 使用 OxideTerm 内置的 Telnet 协议栈（RFC 854），零外部依赖
@@ -13,7 +16,7 @@
 
 ## 系统要求
 
-- OxideTerm >= 1.3.2
+- 如果只是研究或测试本插件，需要 OxideTerm **v1.3.2** 或更高版本。正常使用 Telnet 时，OxideTerm v1.3.2+ 已经内置 Telnet 支持，不需要安装本插件。
 
 ## 安装
 
